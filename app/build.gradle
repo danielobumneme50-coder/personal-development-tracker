@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.growth365.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.growth365.app'
+        minSdk 23
+        targetSdk 34
+        versionCode 3
+        versionName '1.2'
+    }
+}
